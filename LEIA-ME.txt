@@ -1,0 +1,4 @@
+1) No GitHub: Add file > Upload files > selecione TODOS estes arquivos > Commit.
+2) Abra o arquivo build-apk.yml no GitHub > lapis (editar) > no nome do arquivo,
+   escreva .github/workflows/ na frente de build-apk.yml > Commit.
+3) Aba Actions > espere o check verde > baixe ITAIM-BANK-apk em Artifacts.
